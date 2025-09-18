@@ -22,7 +22,7 @@ def register_icons():
     # Define the path to the icons folder
     icons_dir = os.path.join(addon_directory, "icons")
     icons_collection["custom_icons"] = bpy.utils.previews.new()
-    icons_collection["custom_icons"].load("red_error", os.path.join(icons_dir, "red_error.png"), 'IMAGE')
+    icons_collection["custom_icons"].load("red_error", os.path.join(icons_dir, "Red_error.png"), 'IMAGE')
 
 def unregister_icons():
     bpy.utils.previews.remove(icons_collection["custom_icons"])

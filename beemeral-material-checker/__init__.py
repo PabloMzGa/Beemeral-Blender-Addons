@@ -4,7 +4,9 @@ bl_info = {
     "author": "Pablo Martínez",
     "version": (1, 0, 0),
     "blender": (4, 0, 0),
+    "location": "View3D > Sidebar > Beemeral",
     "category": "Material",
+    "doc_url": "https://github.com/PabloMzGa/Beemeral-Blender-Addons/blob/main/beemeral-material-checker/README.md",
 }
 
 

@@ -30,7 +30,7 @@ An intelligent material validation system designed for consistent texture naming
 - **Interactive Correction Tools**: Visual indicators and correction suggestions
 - **Batch Material Processing**: Analyze multiple materials simultaneously
 
-📖 **[Complete Material Configurator Documentation](beemeral-material-configurator/README.md)**
+📖 **[Complete Material Configurator Documentation](beemeral-material-checker/README.md)**
 
 ## 📋 Requirements
 

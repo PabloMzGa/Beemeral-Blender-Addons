@@ -2,10 +2,11 @@ bl_info = {
     "name": "Beemeral Diagnoser",
     "description": "Diagnoses the selected object and returns a report",
     "author": "Pablo Martínez",
-    "version": (1, 0),
+    "version": (1, 0, 0),
     "blender": (4, 0, 0),
     "location": "View3D > Object > Diagnose",
     "category": "Object",
+    "doc_url": "https://github.com/PabloMzGa/Beemeral-Blender-Addons/blob/main/beemeral-diagnoser/README.md",
 }
 
 

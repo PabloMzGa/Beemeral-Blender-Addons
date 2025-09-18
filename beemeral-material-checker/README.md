@@ -1,10 +1,10 @@
-# Beemeral Material Configurator
+# Beemeral Material Checker
 
 A comprehensive material validation and configuration tool for Blender that ensures materials and textures follow Beemeral platform naming conventions and quality standards.
 
 ## 🚀 Features Overview
 
-The Beemeral Material Configurator provides two main analysis categories:
+The Beemeral Material Checker provides two main analysis categories:
 - **Material Analysis**: Detailed material properties and validation
 - **Object Materials Info**: Interactive material inspection and error correction tools
 
@@ -150,7 +150,7 @@ Material: 07_MetalCopperOld
 - **Error**: "ERROR: Texture node is not set to NonColor"
 - **Why**: These contain data values, not color information
 
-## 🔧 Material Configuration Tools
+## 🔧 Material Check Tools
 
 ### ID Assignment Tool
 - **Operator**: `SetIDOperator`
